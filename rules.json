@@ -1,0 +1,163 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "brands": {
+  "mercadopago": [
+   "mercadopago.com.ar",
+   "mercadopago.com",
+   "mercadolibre.com.ar",
+   "mercadolibre.com",
+   "mpago.la",
+   "mpago.li"
+  ],
+  "mercadolibre": [
+   "mercadolibre.com.ar",
+   "mercadolibre.com",
+   "mercadopago.com.ar",
+   "mercadopago.com"
+  ],
+  "santander": [
+   "santander.com.ar",
+   "santander.com"
+  ],
+  "bbva": [
+   "bbva.com.ar",
+   "bbva.com"
+  ],
+  "bancogalicia": [
+   "bancogalicia.com",
+   "bancogalicia.com.ar",
+   "galicia.ar"
+  ],
+  "naranjax": [
+   "naranjax.com"
+  ],
+  "uala": [
+   "uala.com.ar",
+   "uala.ar"
+  ],
+  "brubank": [
+   "brubank.com"
+  ],
+  "bancomacro": [
+   "macro.com.ar"
+  ],
+  "banconacion": [
+   "bna.com.ar"
+  ],
+  "afip": [
+   "afip.gob.ar",
+   "arca.gob.ar"
+  ],
+  "anses": [
+   "anses.gob.ar"
+  ],
+  "correoargentino": [
+   "correoargentino.com.ar"
+  ],
+  "andreani": [
+   "andreani.com"
+  ],
+  "whatsapp": [
+   "whatsapp.com",
+   "whatsapp.net",
+   "wa.me"
+  ],
+  "netflix": [
+   "netflix.com"
+  ],
+  "paypal": [
+   "paypal.com"
+  ],
+  "claro": [
+   "claro.com.ar",
+   "claro.com"
+  ],
+  "movistar": [
+   "movistar.com.ar",
+   "movistar.com"
+  ],
+  "cuentadni": [
+   "bancoprovincia.com.ar"
+  ],
+  "bancoprovincia": [
+   "bancoprovincia.com.ar"
+  ],
+  "bancociudad": [
+   "bancociudad.com.ar"
+  ],
+  "binance": [
+   "binance.com"
+  ],
+  "lemoncash": [
+   "lemon.me"
+  ],
+  "temu": [
+   "temu.com"
+  ],
+  "shein": [
+   "shein.com",
+   "shein.com.ar"
+  ]
+ },
+ "suspiciousTlds": [
+  "zip",
+  "mov",
+  "top",
+  "xyz",
+  "click",
+  "icu",
+  "buzz",
+  "cfd",
+  "sbs",
+  "rest",
+  "lol",
+  "cyou",
+  "monster",
+  "quest",
+  "work",
+  "support",
+  "live",
+  "shop",
+  "online",
+  "site",
+  "cam",
+  "bond",
+  "mom",
+  "beauty"
+ ],
+ "shorteners": [
+  "bit.ly",
+  "tinyurl.com",
+  "t.co",
+  "goo.gl",
+  "cutt.ly",
+  "is.gd",
+  "ow.ly",
+  "rebrand.ly",
+  "shorturl.at",
+  "acortar.link",
+  "t.ly",
+  "rb.gy",
+  "tiny.cc",
+  "s.id",
+  "bit.do",
+  "shorturl.ar"
+ ],
+ "blockedDomains": [],
+ "scamWords": [
+  "premio",
+  "sorteo",
+  "reintegro",
+  "reembolso",
+  "regalo",
+  "ganaste",
+  "desbloquear",
+  "verificar-cuenta",
+  "bono-anses",
+  "beneficio-anses",
+  "cuenta-suspendida",
+  "token-banco"
+ ],
+ "trustedInstallers": []
+}
